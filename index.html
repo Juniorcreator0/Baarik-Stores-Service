@@ -97,7 +97,7 @@
 
   /* Compare v3 */
   .cmp{max-width:920px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:0 30px 60px -40px rgba(1,69,67,.3)}
-  .cmp-row{display:grid;grid-template-columns:1.35fr 1fr .9fr 1.6fr;align-items:center;gap:14px;padding:16px 22px;border-bottom:1px solid #F3D6D2}
+  .cmp-row{display:grid;grid-template-columns:1.35fr 1fr 2fr;align-items:center;gap:14px;padding:16px 22px;border-bottom:1px solid #F3D6D2}
   .cmp-head{background:#F5FAF9;font-weight:800;font-size:14px;color:var(--muted);padding:13px 22px;border-bottom:1px solid var(--line)}
   .cmp-head span:not(:first-child){text-align:center}
   .cmp-brand{display:flex;align-items:center;gap:12px}
@@ -142,7 +142,8 @@
     .cmp-brand{grid-area:brand}.cmp-sub{grid-area:sub;text-align:left}.cmp-year{display:none}
     .cmp-3y{grid-area:bar;flex-direction:row-reverse;align-items:center;gap:12px}.cmp-3y .cmp-bar{flex:1}
     .cmp-3y b{font-size:16px;white-space:nowrap}
-    .cmp-3y b::before{content:"3 سنين: ";font-weight:600;font-size:12.5px;opacity:.75}
+    .cmp-3y b::before{content:"كل سنة: ";font-weight:600;font-size:12.5px;opacity:.75}
+.cmp-row.us .cmp-3y b::before{content:"مرة وحدة: "}
     .cmp-row.us{padding:32px 16px 18px}.cmp-row.us .cmp-3y b{font-size:19px}
     .renew,.once{font-size:12.5px;padding:5px 9px}
     .cmp-logo{width:40px;height:40px;flex-basis:40px}.cmp-logo img{width:26px;height:26px}
@@ -330,45 +331,40 @@
   <div class="wrap">
     <div class="sec-head">
       <span class="eyebrow">قارن بنفسك</span>
-      <h2>كم بتدفع للمنصات خلال 3 سنين؟</h2>
-      <p>المنصات المشهورة تحاسبك كل شهر طول ما متجرك شغّال، ومع بارك تدفع مرة وحدة وبس.</p>
+      <h2>كم بتدفع للمنصات كل سنة؟</h2>
+      <p>المنصات المشهورة تحاسبك اشتراك كل شهر أو كل سنة طول ما متجرك شغّال، ومع بارك تدفع مرة وحدة والمتجر ملكك مدى الحياة.</p>
     </div>
     <div class="cmp" id="cmpBox">
-    <div class="cmp-row cmp-head"><span>المنصة</span><span>الاشتراك</span><span>خلال سنة</span><span>خلال 3 سنين</span></div>
+    <div class="cmp-row cmp-head"><span>المنصة</span><span>الاشتراك</span><span>تكلفتك كل سنة</span></div>
     <div class="cmp-row comp">
       <div class="cmp-brand"><span class="cmp-logo"><img src="https://www.google.com/s2/favicons?domain=zid.sa&sz=128" alt="زد Zid" loading="lazy"></span><div><b>زد Zid</b><small>باقة Lite</small></div></div>
       <div class="cmp-sub"><span class="renew"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg>96 ريال / شهر</span></div>
-      <div class="cmp-year">≈ 1,150 ريال</div>
-      <div class="cmp-3y"><b>≈ 3,460 ريال</b><span class="cmp-bar"><i style="--w:91%"></i></span></div>
+      <div class="cmp-3y"><b>≈ 1,150 ريال</b><span class="cmp-bar"><i style="--w:91%"></i></span></div>
     </div>
     <div class="cmp-row comp">
       <div class="cmp-brand"><span class="cmp-logo"><img src="https://www.google.com/s2/favicons?domain=salla.sa&sz=128" alt="سلة Salla" loading="lazy"></span><div><b>سلة Salla</b><small>باقة سلة بلس</small></div></div>
       <div class="cmp-sub"><span class="renew"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg>960 ريال / سنة</span></div>
-      <div class="cmp-year">≈ 960 ريال</div>
-      <div class="cmp-3y"><b>≈ 2,880 ريال</b><span class="cmp-bar"><i style="--w:76%"></i></span></div>
+      <div class="cmp-3y"><b>≈ 960 ريال</b><span class="cmp-bar"><i style="--w:76%"></i></span></div>
     </div>
     <div class="cmp-row comp">
       <div class="cmp-brand"><span class="cmp-logo"><img src="https://www.google.com/s2/favicons?domain=shopify.com&sz=128" alt="Shopify" loading="lazy"></span><div><b>Shopify</b><small>باقة Basic</small></div></div>
       <div class="cmp-sub"><span class="renew"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg>87 ريال / شهر</span></div>
-      <div class="cmp-year">≈ 1,050 ريال</div>
-      <div class="cmp-3y"><b>≈ 3,150 ريال</b><span class="cmp-bar"><i style="--w:83%"></i></span></div>
+      <div class="cmp-3y"><b>≈ 1,050 ريال</b><span class="cmp-bar"><i style="--w:83%"></i></span></div>
     </div>
     <div class="cmp-row comp">
       <div class="cmp-brand"><span class="cmp-logo"><img src="https://www.google.com/s2/favicons?domain=wix.com&sz=128" alt="Wix" loading="lazy"></span><div><b>Wix</b><small>باقة Core</small></div></div>
       <div class="cmp-sub"><span class="renew"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg>106 ريال / شهر</span></div>
-      <div class="cmp-year">≈ 1,270 ريال</div>
-      <div class="cmp-3y"><b>≈ 3,800 ريال</b><span class="cmp-bar"><i style="--w:100%"></i></span></div>
+      <div class="cmp-3y"><b>≈ 1,270 ريال</b><span class="cmp-bar"><i style="--w:100%"></i></span></div>
     </div>
     <div class="cmp-row us">
       <span class="cmp-pick">✓ اختيارك الصح</span>
       <div class="cmp-brand"><span class="cmp-logo"><img src="613159804_122111070999158646_2654228719533844693_n.jpg" alt="بارك"></span><div><b>بارك</b><small>سعر العرض</small></div></div>
       <div class="cmp-sub"><span class="once"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg>600 ريال مرة وحدة</span></div>
-      <div class="cmp-year">600 ريال</div>
-      <div class="cmp-3y"><b>600 ريال</b><span class="cmp-bar"><i style="--w:16%"></i></span><span class="cmp-forever">والسنين اللي بعدها: بدون اشتراك — بس رصيد طلبات من 5$ لكل 125 طلب بعد أول 375 طلب</span></div>
+      <div class="cmp-3y"><b>600 ريال</b><span class="cmp-bar"><i style="--w:47%"></i></span><span class="cmp-forever">وبعدها 0 ريال اشتراك كل سنة، والمتجر ملكك مدى الحياة — بس رصيد طلبات من 5$ لكل 125 طلب بعد أول 375 طلب</span></div>
     </div>
   </div>
     <div class="save-box">
-      <p>توفّر <span>أكثر من 2,000 ريال</span> خلال 3 سنين، وبعدها ما في اشتراك، بس رصيد طلبات بسيط على قد مبيعاتك.</p>
+      <p>توفّر اشتراك المنصات اللي متوسطه <span>حوالي 1,100 ريال كل سنة</span>، لأن متجرك مع بارك ملكك مدى الحياة بدون أي اشتراك، بس رصيد طلبات بسيط على قد مبيعاتك.</p>
       <a href="#order" class="btn btn-primary btn-sm">احجز بسعر العرض</a>
     </div>
     <p class="note">* أسعار تقريبية محوّلة للريال من الباقات المعلنة على مواقع المنصات الرسمية (نوفمبر 2026)، وقد تختلف حسب الدولة ونوع الاشتراك، ولا تشمل عمولات المعاملات أو التطبيقات الإضافية.</p>
