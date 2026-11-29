@@ -147,21 +147,8 @@
     .renew,.once{font-size:12.5px;padding:5px 9px}
     .cmp-logo{width:40px;height:40px;flex-basis:40px}.cmp-logo img{width:26px;height:26px}
   }
-  /* Currency switcher */
+  /* Header end */
   .nav-end{display:flex;align-items:center;gap:10px}
-  .cur{position:relative}
-  .cur-btn{display:flex;align-items:center;gap:6px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 12px;font:inherit;font-weight:800;font-size:14px;color:var(--maroon-dark);cursor:pointer}
-  .fl{width:22px;height:15px;border-radius:3px;object-fit:cover;box-shadow:0 0 0 1px rgba(0,0,0,.08);flex:0 0 22px}
-  .cur-btn svg{width:12px;height:12px}
-  .cur-menu{position:absolute;top:calc(100% + 8px);left:0;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 20px 40px -20px rgba(1,69,67,.35);padding:6px;min-width:200px;display:none;z-index:90}
-  .cur.open .cur-menu{display:block}
-  .cur-opt{display:flex;align-items:center;gap:10px;width:100%;border:0;background:none;padding:9px 10px;border-radius:10px;font:inherit;font-size:14.5px;font-weight:700;cursor:pointer;color:var(--ink)}
-  .cur-opt small{margin-inline-start:auto;color:var(--muted);font-weight:700}
-  .cur-opt:hover,.cur-opt.on{background:var(--maroon-soft)}
-  .cur-bottom{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;padding:28px 20px 10px}
-  .cur-bottom>span{font-weight:800;color:var(--muted);margin-inline-end:4px}
-  .cur-pill{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 12px;font:inherit;font-size:14px;font-weight:700;cursor:pointer;color:var(--ink)}
-  .cur-pill.on{background:var(--maroon);border-color:var(--maroon);color:#fff}
   .save-box{max-width:900px;margin:22px auto 0;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;background:#FBF6E6;border:1px dashed var(--gold);border-radius:18px;padding:18px 24px}
   .save-box p{font-size:19px;font-weight:800}
   .save-box p span{color:var(--maroon)}
@@ -293,7 +280,6 @@
   <div class="wrap nav">
     <a href="#" class="logo"><img src="613159804_122111070999158646_2654228719533844693_n.jpg" alt="مؤسسة بارك"><small>تصميم المتاجر الإلكترونية</small></a>
     <div class="nav-end">
-      <div class="cur" id="curTop"><button type="button" class="cur-btn" aria-label="اختر العملة"><img class="fl" src="https://flagcdn.com/w40/qa.png" alt="" width="22" height="15"><b>QAR</b><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 4l4 4 4-4"/></svg></button><div class="cur-menu"><button type="button" class="cur-opt" data-k="QA"><img class="fl" src="https://flagcdn.com/w40/qa.png" alt="" width="22" height="15">قطر<small>QAR</small></button><button type="button" class="cur-opt" data-k="SA"><img class="fl" src="https://flagcdn.com/w40/sa.png" alt="" width="22" height="15">السعودية<small>SAR</small></button><button type="button" class="cur-opt" data-k="AE"><img class="fl" src="https://flagcdn.com/w40/ae.png" alt="" width="22" height="15">الإمارات<small>AED</small></button><button type="button" class="cur-opt" data-k="KW"><img class="fl" src="https://flagcdn.com/w40/kw.png" alt="" width="22" height="15">الكويت<small>KWD</small></button><button type="button" class="cur-opt" data-k="BH"><img class="fl" src="https://flagcdn.com/w40/bh.png" alt="" width="22" height="15">البحرين<small>BHD</small></button><button type="button" class="cur-opt" data-k="OM"><img class="fl" src="https://flagcdn.com/w40/om.png" alt="" width="22" height="15">عُمان<small>OMR</small></button></div></div>
       <a href="#order" class="btn btn-primary btn-sm">احجز متجرك الحين</a>
     </div>
   </div>
@@ -307,8 +293,8 @@
       <h1>امتلك متجر <em>ملكك للأبد</em><span class="sub">بدون اشتراكات شهرية</span></h1>
       <p class="lead">متجر إلكتروني احترافي بتصميم مخصص لنشاطك، يشتغل بسلاسة على الجوال والكمبيوتر، ويستقبل طلبات عملائك من أول يوم.</p>
       <div class="price-row">
-        <div class="price-now">600 <small>ر.ق</small></div>
-        <div class="price-old">999 ر.ق</div>
+        <div class="price-now">600 <small>ريال</small></div>
+        <div class="price-old">999 ريال</div>
         <div class="save">وفّر 399 ريال</div>
       </div>
       <div class="cta-row">
@@ -351,41 +337,41 @@
     <div class="cmp-row cmp-head"><span>المنصة</span><span>الاشتراك</span><span>خلال سنة</span><span>خلال 3 سنين</span></div>
     <div class="cmp-row comp">
       <div class="cmp-brand"><span class="cmp-logo"><img src="https://www.google.com/s2/favicons?domain=zid.sa&sz=128" alt="زد Zid" loading="lazy"></span><div><b>زد Zid</b><small>باقة Lite</small></div></div>
-      <div class="cmp-sub"><span class="renew"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg>96 ر.ق / شهر</span></div>
-      <div class="cmp-year">≈ 1,150 ر.ق</div>
-      <div class="cmp-3y"><b>≈ 3,460 ر.ق</b><span class="cmp-bar"><i style="--w:91%"></i></span></div>
+      <div class="cmp-sub"><span class="renew"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg>96 ريال / شهر</span></div>
+      <div class="cmp-year">≈ 1,150 ريال</div>
+      <div class="cmp-3y"><b>≈ 3,460 ريال</b><span class="cmp-bar"><i style="--w:91%"></i></span></div>
     </div>
     <div class="cmp-row comp">
       <div class="cmp-brand"><span class="cmp-logo"><img src="https://www.google.com/s2/favicons?domain=salla.sa&sz=128" alt="سلة Salla" loading="lazy"></span><div><b>سلة Salla</b><small>باقة سلة بلس</small></div></div>
-      <div class="cmp-sub"><span class="renew"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg>960 ر.ق / سنة</span></div>
-      <div class="cmp-year">≈ 960 ر.ق</div>
-      <div class="cmp-3y"><b>≈ 2,880 ر.ق</b><span class="cmp-bar"><i style="--w:76%"></i></span></div>
+      <div class="cmp-sub"><span class="renew"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg>960 ريال / سنة</span></div>
+      <div class="cmp-year">≈ 960 ريال</div>
+      <div class="cmp-3y"><b>≈ 2,880 ريال</b><span class="cmp-bar"><i style="--w:76%"></i></span></div>
     </div>
     <div class="cmp-row comp">
       <div class="cmp-brand"><span class="cmp-logo"><img src="https://www.google.com/s2/favicons?domain=shopify.com&sz=128" alt="Shopify" loading="lazy"></span><div><b>Shopify</b><small>باقة Basic</small></div></div>
-      <div class="cmp-sub"><span class="renew"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg>87 ر.ق / شهر</span></div>
-      <div class="cmp-year">≈ 1,050 ر.ق</div>
-      <div class="cmp-3y"><b>≈ 3,150 ر.ق</b><span class="cmp-bar"><i style="--w:83%"></i></span></div>
+      <div class="cmp-sub"><span class="renew"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg>87 ريال / شهر</span></div>
+      <div class="cmp-year">≈ 1,050 ريال</div>
+      <div class="cmp-3y"><b>≈ 3,150 ريال</b><span class="cmp-bar"><i style="--w:83%"></i></span></div>
     </div>
     <div class="cmp-row comp">
       <div class="cmp-brand"><span class="cmp-logo"><img src="https://www.google.com/s2/favicons?domain=wix.com&sz=128" alt="Wix" loading="lazy"></span><div><b>Wix</b><small>باقة Core</small></div></div>
-      <div class="cmp-sub"><span class="renew"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg>106 ر.ق / شهر</span></div>
-      <div class="cmp-year">≈ 1,270 ر.ق</div>
-      <div class="cmp-3y"><b>≈ 3,800 ر.ق</b><span class="cmp-bar"><i style="--w:100%"></i></span></div>
+      <div class="cmp-sub"><span class="renew"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg>106 ريال / شهر</span></div>
+      <div class="cmp-year">≈ 1,270 ريال</div>
+      <div class="cmp-3y"><b>≈ 3,800 ريال</b><span class="cmp-bar"><i style="--w:100%"></i></span></div>
     </div>
     <div class="cmp-row us">
       <span class="cmp-pick">✓ اختيارك الصح</span>
       <div class="cmp-brand"><span class="cmp-logo"><img src="613159804_122111070999158646_2654228719533844693_n.jpg" alt="بارك"></span><div><b>بارك</b><small>سعر العرض</small></div></div>
-      <div class="cmp-sub"><span class="once"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg>600 ر.ق مرة وحدة</span></div>
-      <div class="cmp-year">600 ر.ق</div>
-      <div class="cmp-3y"><b>600 ر.ق</b><span class="cmp-bar"><i style="--w:16%"></i></span><span class="cmp-forever">والسنين اللي بعدها: بدون اشتراك — بس رصيد طلبات من 5$ لكل 125 طلب بعد أول 375 طلب</span></div>
+      <div class="cmp-sub"><span class="once"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg>600 ريال مرة وحدة</span></div>
+      <div class="cmp-year">600 ريال</div>
+      <div class="cmp-3y"><b>600 ريال</b><span class="cmp-bar"><i style="--w:16%"></i></span><span class="cmp-forever">والسنين اللي بعدها: بدون اشتراك — بس رصيد طلبات من 5$ لكل 125 طلب بعد أول 375 طلب</span></div>
     </div>
   </div>
     <div class="save-box">
       <p>توفّر <span>أكثر من 2,000 ريال</span> خلال 3 سنين، وبعدها ما في اشتراك، بس رصيد طلبات بسيط على قد مبيعاتك.</p>
       <a href="#order" class="btn btn-primary btn-sm">احجز بسعر العرض</a>
     </div>
-    <p class="note">* أسعار تقريبية محوّلة للريال القطري من الباقات المعلنة على مواقع المنصات الرسمية (نوفمبر 2026)، وقد تختلف حسب الدولة ونوع الاشتراك، ولا تشمل عمولات المعاملات أو التطبيقات الإضافية.</p>
+    <p class="note">* أسعار تقريبية محوّلة للريال من الباقات المعلنة على مواقع المنصات الرسمية (نوفمبر 2026)، وقد تختلف حسب الدولة ونوع الاشتراك، ولا تشمل عمولات المعاملات أو التطبيقات الإضافية.</p>
   </div>
 </section>
 
@@ -480,8 +466,8 @@
         </ul>
       </div>
       <div class="offer-card">
-        <div class="old">999 ر.ق</div>
-        <div class="now">600 <small>ر.ق</small></div>
+        <div class="old">999 ريال</div>
+        <div class="now">600 <small>ريال</small></div>
         <div class="pnote">دفعة وحدة فقط</div>
         <div class="countdown" style="display:flex">
           <div class="cd" style="flex:1"><b>15</b><small>متجر بس عليهم الهدية</small></div>
@@ -593,8 +579,6 @@
   </div>
 </div>
 
-<div class="cur-bottom" id="curBottom"><span>اعرض الأسعار بعملة:</span><button type="button" class="cur-pill" data-k="QA"><img class="fl" src="https://flagcdn.com/w40/qa.png" alt="" width="22" height="15"> QAR</button><button type="button" class="cur-pill" data-k="SA"><img class="fl" src="https://flagcdn.com/w40/sa.png" alt="" width="22" height="15"> SAR</button><button type="button" class="cur-pill" data-k="AE"><img class="fl" src="https://flagcdn.com/w40/ae.png" alt="" width="22" height="15"> AED</button><button type="button" class="cur-pill" data-k="KW"><img class="fl" src="https://flagcdn.com/w40/kw.png" alt="" width="22" height="15"> KWD</button><button type="button" class="cur-pill" data-k="BH"><img class="fl" src="https://flagcdn.com/w40/bh.png" alt="" width="22" height="15"> BHD</button><button type="button" class="cur-pill" data-k="OM"><img class="fl" src="https://flagcdn.com/w40/om.png" alt="" width="22" height="15"> OMR</button></div>
-
 <footer><img src="613159804_122111070999158646_2654228719533844693_n.jpg" alt="مؤسسة بارك" style="width:56px;height:56px;border-radius:14px;margin:0 auto 10px">© <span id="yr"></span> بارك — تصميم المتاجر الإلكترونية. جميع الحقوق محفوظة</footer>
 
 <a href="#" class="wa-float js-wa" aria-label="واتساب">
@@ -602,76 +586,12 @@
 </a>
 
 <div class="m-bar">
-  <div class="p"><s>999 ر.ق</s>600 ر.ق</div>
+  <div class="p"><s>999 ريال</s>600 ريال</div>
   <a href="#order" class="btn btn-primary btn-sm">احجز بخصم 40%</a>
 </div>
 
 <script>
-/* ===== العملة واللهجة حسب الدولة =====
-   p = سعر العرض ، o = السعر قبل الخصم (عدّلهم براحتك لكل دولة)
-   r = سعر التحويل من الريال القطري (لأسعار المنصات المنافسة) ، d = تعديلات اللهجة */
 (function(){
-  var C={
-    QA:{cc:'+974',code:'QAR',sym:'ر.ق',w:'ريال',adj:'قطري',full:'الريال القطري',r:1,p:600,o:999,d:[]},
-    SA:{cc:'+966',code:'SAR',sym:'ر.س',w:'ريال',adj:'سعودي',full:'الريال السعودي',r:1.03,p:620,o:1030,
-        d:[['إيش','وش'],['مع أي أحد','مع أحد']]},
-    AE:{cc:'+971',code:'AED',sym:'د.إ',w:'درهم',adj:'إماراتي',full:'الدرهم الإماراتي',r:1.009,p:600,o:1000,
-        d:[['إيش','شو'],['رقم الجوال','رقم الموبايل'],['على الجوال','على الموبايل'],['من الجوال','من الموبايل'],['مو قالب','مب قالب'],['مع أي أحد','مع حد']]},
-    KW:{cc:'+965',code:'KWD',sym:'د.ك',w:'دينار',adj:'كويتي',full:'الدينار الكويتي',r:0.0843,p:50,o:84,
-        d:[['إيش','شنو'],['كم بتدفع','جم بتدفع'],['كم ياخذ','جم ياخذ'],['رقم الجوال','رقم التلفون'],['مع أي أحد','مع أحد']]},
-    BH:{cc:'+973',code:'BHD',sym:'د.ب',w:'دينار',adj:'بحريني',full:'الدينار البحريني',r:0.1033,p:62,o:103,
-        d:[['إيش','شنو'],['كم بتدفع','جم بتدفع'],['كم ياخذ','جم ياخذ'],['رقم الجوال','رقم الموبايل']]},
-    OM:{cc:'+968',code:'OMR',sym:'ر.ع',w:'ريال',adj:'عماني',full:'الريال العماني',r:0.1056,p:63,o:105,
-        d:[['إيش','شو'],['رقم الجوال','رقم الهاتف']]}
-  };
-  var TZ={'Asia/Qatar':'QA','Asia/Riyadh':'SA','Asia/Dubai':'AE','Asia/Kuwait':'KW','Asia/Bahrain':'BH','Asia/Muscat':'OM'};
-  var cur='QA', nodes=[];
-  function fmt(v){return Number(v).toLocaleString('en-US',{maximumFractionDigits:1});}
-  function num(t){return parseFloat(String(t).replace(/,/g,''));}
-  function conv(q){
-    var c=C[cur]; if(cur==='QA') return q;
-    if(q===600) return c.p; if(q===999) return c.o; if(q===399) return c.o-c.p;
-    if(q===2000){var s=conv(2880)-c.p, st=c.r<0.2?10:100; return Math.floor(s/st)*st;}
-    var v=q*c.r;
-    if(c.r<0.2) return v>=20?Math.round(v):Math.round(v*10)/10;
-    return v>=500?Math.round(v/10)*10:Math.round(v);
-  }
-  function tr(t){
-    var c=C[cur];
-    c.d.forEach(function(p){t=t.split(p[0]).join(p[1]);});
-    t=t.replace('للريال القطري','إلى '+c.full);
-    t=t.replace(/(\d[\d,]*(?:\.\d+)?)(\s*)(ر\.ق|ريال)/g,function(m,n,s,u){return fmt(conv(num(n)))+s+(u==='ريال'?c.w:c.sym);});
-    t=t.replace(/يرجع (\d[\d,]*)(?![\d,]*\s*(ر\.|ريال|درهم|دينار|د\.))/,function(m,n){return 'يرجع '+fmt(conv(num(n)));});
-    var tt=t.trim();
-    if(tt==='600'||tt==='999') t=t.replace(tt,fmt(conv(+tt)));
-    else if(tt==='ر.ق') t=t.replace(tt,c.sym);
-    return t;
-  }
-  window.bkPrice=function(){var c=C[cur];return fmt(c.p)+' '+c.w+' '+c.adj;};
-  var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
-  while(w.nextNode()){var n=w.currentNode,pe=n.parentElement;
-    if(!n.nodeValue.trim()||!pe||/^(SCRIPT|STYLE|OPTION)$/.test(pe.tagName)||pe.closest('.cur,.cur-bottom')) continue;
-    nodes.push({n:n,o:n.nodeValue});}
-  var cc=document.getElementById('cc');
-  function apply(k,save){
-    if(!C[k]) k='QA'; cur=k; var c=C[k];
-    nodes.forEach(function(x){x.n.nodeValue=tr(x.o);});
-    document.querySelectorAll('[data-k]').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-k')===k);});
-    var t=document.querySelector('#curTop .cur-btn'); if(t){t.querySelector('.fl').src='https://flagcdn.com/w40/'+k.toLowerCase()+'.png';t.querySelector('b').textContent=c.code;}
-    document.documentElement.setAttribute('data-country',k);
-    if(cc&&cc.value!==c.cc){cc.value=c.cc;cc.dispatchEvent(new Event('change'));}
-    var msg='السلام عليكم، أبي أستفسر عن عرض المتجر الإلكتروني بـ '+window.bkPrice()+' (هدية أول 15 متجر)';
-    document.querySelectorAll('.js-wa').forEach(function(a){if(/text=/.test(a.href)) a.href=a.href.replace(/text=.*$/,'text='+encodeURIComponent(msg));});
-    if(save){try{localStorage.setItem('bk_country',k);}catch(e){}}
-  }
-  var start='QA';
-  try{start=localStorage.getItem('bk_country')||TZ[Intl.DateTimeFormat().resolvedOptions().timeZone]||'QA';}catch(e){}
-  apply(start,false);
-  var top=document.getElementById('curTop');
-  if(top){top.querySelector('.cur-btn').addEventListener('click',function(e){e.stopPropagation();top.classList.toggle('open');});
-    document.addEventListener('click',function(){top.classList.remove('open');});}
-  document.querySelectorAll('.cur-opt,.cur-pill').forEach(function(b){b.addEventListener('click',function(){apply(b.getAttribute('data-k'),true);if(top)top.classList.remove('open');});});
-  if(cc) cc.addEventListener('change',function(e){if(!e.isTrusted)return;for(var k in C){if(C[k].cc===cc.value&&k!==cur){apply(k,true);break;}}});
   var box=document.getElementById('cmpBox');
   if(box){if(!('IntersectionObserver' in window)) box.classList.add('in');
     else{var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){box.classList.add('in');io.disconnect();}},{threshold:.25});io.observe(box);}}
@@ -685,7 +605,7 @@
   // ================================
 
   function waLink(msg){ return "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(msg); }
-  var defaultMsg = "السلام عليكم، أبي أستفسر عن عرض المتجر الإلكتروني بـ " + (window.bkPrice ? bkPrice() : "600 ريال") + " (هدية أول 15 متجر)";
+  var defaultMsg = "السلام عليكم، أبي أستفسر عن عرض المتجر الإلكتروني بـ " + "600 ريال" + " (هدية أول 15 متجر)";
   document.querySelectorAll('.js-wa').forEach(function(a){ a.href = waLink(defaultMsg); a.target = "_blank"; a.rel = "noopener"; });
 
   var end = new Date(OFFER_END).getTime();
@@ -721,7 +641,7 @@
       fetch(SHEET_URL, { method: 'POST', mode: 'no-cors', keepalive: true,
         body: new URLSearchParams({ name: f.name.value, phone: phone, type: f.type.value, source: location.hostname }) });
     } catch (_) {}
-    var msg = "السلام عليكم، أبي أحجز عرض المتجر الإلكتروني بـ " + (window.bkPrice ? bkPrice() : "600 ريال") + "\nالاسم: " + f.name.value + "\nالجوال: " + phone + "\nنوع النشاط: " + f.type.value;
+    var msg = "السلام عليكم، أبي أحجز عرض المتجر الإلكتروني بـ " + "600 ريال" + "\nالاسم: " + f.name.value + "\nالجوال: " + phone + "\nنوع النشاط: " + f.type.value;
     var link = waLink(msg);
     document.getElementById('thanksWa').href = link;
     document.getElementById('formBox').classList.add('done');
