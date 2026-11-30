@@ -1,6 +1,13 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-TC3F3396');</script>
+<!-- End Google Tag Manager -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>بارك | امتلك متجر ملكك للأبد بدون اشتراكات شهرية — هدية لأول 15 متجر</title>
@@ -275,6 +282,10 @@
 </style>
 </head>
 <body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TC3F3396"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
 
 <div class="promo-bar">🎁 هدية لأول 15 متجر: استشارة تسويقية مجانية + خصم <span>40%</span> على متجرك</div>
 
@@ -603,7 +614,14 @@
 
   function waLink(msg){ return "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(msg); }
   var defaultMsg = "السلام عليكم، أبي أستفسر عن عرض المتجر الإلكتروني بـ " + "600 ريال" + " (هدية أول 15 متجر)";
-  document.querySelectorAll('.js-wa').forEach(function(a){ a.href = waLink(defaultMsg); a.target = "_blank"; a.rel = "noopener"; });
+  window.dataLayer = window.dataLayer || [];
+document.querySelectorAll('.js-wa').forEach(function(a){ a.href = waLink(defaultMsg); a.target = "_blank"; a.rel = "noopener"; });
+// تتبع ضغطات الواتساب (GTM: whatsapp_click)
+document.addEventListener('click', function(e){
+var a = e.target.closest && e.target.closest('.js-wa, #thanksWa'); if(!a) return;
+var loc = a.id === 'thanksWa' ? 'thanks' : a.classList.contains('wa-float') ? 'floating' : (a.closest('.hero') ? 'hero' : 'final_cta');
+window.dataLayer.push({ event: 'whatsapp_click', click_location: loc });
+});
 
   var end = new Date(OFFER_END).getTime();
   function pad(n){ return String(n).padStart(2,'0'); }
@@ -640,6 +658,7 @@
     } catch (_) {}
     var msg = "السلام عليكم، أبي أحجز عرض المتجر الإلكتروني بـ " + "600 ريال" + "\nالاسم: " + f.name.value + "\nالجوال: " + phone + "\nنوع النشاط: " + f.type.value;
     var link = waLink(msg);
+window.dataLayer.push({ event: 'generate_lead', business_type: f.type.value });
     document.getElementById('thanksWa').href = link;
     document.getElementById('formBox').classList.add('done');
     window.open(link, '_blank');
